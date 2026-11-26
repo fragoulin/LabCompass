@@ -24,7 +24,7 @@ InstructionItem {
       source: 'qrc:/qt/qml/labcompass/assets/images/instruction/mechanics.svg'
     }
     Text {
-      text: root.mechanics in Global.nameMapping ? Global.nameMapping[root.mechanics] : root.mechanics
+      text: root.mechanics in Mappings.nameMapping ? Mappings.nameMapping[root.mechanics] : root.mechanics
       color: Styles.primaryTextColor
     }
   }

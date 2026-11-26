@@ -35,7 +35,7 @@ else()
   qt_add_executable(${TARGET_NAME} ${SOURCES})
 endif()
 
-set_source_files_properties(qml/Global.qml qml/Styles.qml
+set_source_files_properties(qml/Global.qml qml/Styles.qml qml/Mappings.qml
                             PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 # Set alias for qml files stored in qml directory

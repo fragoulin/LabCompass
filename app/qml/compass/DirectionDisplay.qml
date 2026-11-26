@@ -18,8 +18,8 @@ Item {
 
       Rectangle {
         required property var modelData
-        x: Global.directionMapping[modelData.direction].dx * 48 - width / 2
-        y: Global.directionMapping[modelData.direction].dy * 48 - height / 2
+        x: Mappings.directionMapping[modelData.direction].dx * 48 - width / 2
+        y: Mappings.directionMapping[modelData.direction].dy * 48 - height / 2
         width: 16
         height: 16
         radius: 8
@@ -37,8 +37,8 @@ Item {
 
       Rectangle {
         required property var modelData
-        x: Global.directionMapping[modelData.direction].dx * 30 - width / 2
-        y: Global.directionMapping[modelData.direction].dy * 30 - height / 2
+        x: Mappings.directionMapping[modelData.direction].dx * 30 - width / 2
+        y: Mappings.directionMapping[modelData.direction].dy * 30 - height / 2
         width: 8
         height: 8
         rotation: 45

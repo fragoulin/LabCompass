@@ -28,14 +28,14 @@ InstructionItem {
       required property var modelData
 
       SvgImage {
-        source: grid.modelData in Global.contentIconMapping ? 'qrc:/qt/qml/labcompass/assets/images/lab-content/' + Global.contentIconMapping[grid.modelData] + '.svg' : ''
+        source: grid.modelData in Mappings.contentIconMapping ? 'qrc:/qt/qml/labcompass/assets/images/lab-content/' + Mappings.contentIconMapping[grid.modelData] + '.svg' : ''
         sourceSize.width: 16
         sourceSize.height: 16
       }
 
       Text {
         color: Styles.primaryTextColor
-        text: grid.modelData in Global.nameMapping ? Global.nameMapping[grid.modelData] : grid.modelData
+        text: grid.modelData in Mappings.nameMapping ? Mappings.nameMapping[grid.modelData] : grid.modelData
       }
     }
   }

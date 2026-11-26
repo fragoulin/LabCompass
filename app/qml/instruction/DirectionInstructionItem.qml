@@ -19,7 +19,7 @@ InstructionItem {
                                                                    qsTrId(root.nextRoomName)) : ""
 
   iconSource: connectionType == 'secret' ? 'qrc:/qt/qml/labcompass/assets/images/instruction/secret-passage.svg' : root.direction
-  in Global.directionMapping ? 'qrc:/qt/qml/labcompass/assets/images/instruction/direction_'
+  in Mappings.directionMapping ? 'qrc:/qt/qml/labcompass/assets/images/instruction/direction_'
   + root.direction + '.svg' : nextRoomIsPreviousRoom ? 'qrc:/qt/qml/labcompass/assets/images/instruction/backward.svg' : nextRoomIsUnmarkedOppositeDirection ? 'qrc:/qt/qml/labcompass/assets/images/instruction/opposite.svg' : 'qrc:/qt/qml/labcompass/assets/images/instruction/direction_unknown.svg'
 
   Text {
@@ -39,11 +39,11 @@ InstructionItem {
                                         //@ Instruction
                                         qsTrId(
                                           "id-back-to-previous room") : root.direction
-    in Global.directionMapping ? //: Direction exit (e.g. North Exit). Argument is the direction
+    in Mappings.directionMapping ? //: Direction exit (e.g. North Exit). Argument is the direction
     //% "%1 Exit"
     //@ Instruction
     qsTrId("id-direction-exit").arg(
-    Global.directionMapping[root.direction].name) : root.connectionType == 'secret' ? //: Instruction related to the presence of a secret passage the player can use
+    Mappings.directionMapping[root.direction].name) : root.connectionType == 'secret' ? //: Instruction related to the presence of a secret passage the player can use
                                                                                       //% "Secret Passage"
                                                                                       //@ Instruction
                                                                                       qsTrId('id-secret-passage') : root.nextRoomIsUnmarkedOppositeDirection ? //: Instruction indicating the player to use the opposite exit

@@ -32,10 +32,10 @@ Rectangle {
           spacing: 2
           required property var modelData
           SvgImage {
-            source: parent.modelData in Global.contentIconMapping ? 'qrc:/qt/qml/labcompass/assets/images/lab-content/' + Global.contentIconMapping[parent.modelData] + '.svg' : ''
+            source: parent.modelData in Mappings.contentIconMapping ? 'qrc:/qt/qml/labcompass/assets/images/lab-content/' + Mappings.contentIconMapping[parent.modelData] + '.svg' : ''
           }
           Text {
-            text: parent.modelData in Global.nameMapping ? Global.nameMapping[parent.modelData] : parent.modelData
+            text: parent.modelData in Mappings.nameMapping ? Mappings.nameMapping[parent.modelData] : parent.modelData
             color: Styles.primaryTextColor
             font.pixelSize: 14
           }
