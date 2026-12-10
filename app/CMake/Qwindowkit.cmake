@@ -11,5 +11,5 @@ set(QWINDOWKIT_BUILD_STATIC
 FetchContent_Declare(
   ${TARGET_WINDOW_KIT}
   GIT_REPOSITORY https://github.com/stdware/qwindowkit
-  GIT_TAG a5728ca73d3b0d25a622e6f96130a8ec9ac3a875)
+  GIT_TAG 28d474f225fda46e5455e9bc1a4090db3cac0b8a)
 FetchContent_MakeAvailable(${TARGET_WINDOW_KIT})
