@@ -10,8 +10,8 @@ Window {
   id: window
   objectName: "MainWindow"
   title: "LabCompass"
-  minimumWidth: 230
-  minimumHeight: 270
+  minimumWidth: 260
+  minimumHeight: 370
   maximumWidth: minimumWidth
   maximumHeight: minimumHeight
   color: "transparent"
