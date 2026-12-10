@@ -211,7 +211,10 @@ void Application::restorePreviouslyLoadedMap()
 
         const auto& appData = QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation));
         const auto& lastLoadedMap = appData.absoluteFilePath("lastLoaded.map");
-        labyrinthController->importFile(lastLoadedMap);
+        QFile file(lastLoadedMap);
+        if (file.exists())
+            labyrinthController->importFile(lastLoadedMap);
+        file.close();
     }
 }
 
