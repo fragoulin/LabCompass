@@ -4,350 +4,357 @@
 <context>
     <name></name>
     <message id="id-izaro-ascend-with-precision">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="13"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="15"/>
         <source>Izaro: Ascend with precision.</source>
         <extracomment>Izaro start line &quot;Ascend with precision.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: จง​ขึ้น​ไป​ครอง​อำนาจ​อย่าง​เที่ยงตรง</translation>
     </message>
     <message id="id-izaro-the-goddess-is-watching">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="17"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="19"/>
         <source>Izaro: The Goddess is watching.</source>
         <extracomment>Izaro start line &quot;The Goddess is watching.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ท่าน​เทพี​กำลัง​เฝ้าดู</translation>
     </message>
     <message id="id-izaro-justice-will-prevail">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="21"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="23"/>
         <source>Izaro: Justice will prevail.</source>
         <extracomment>Izaro start line &quot;Justice will prevail.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ความ​ยุติธรรม​ย่อม​ครอง​ชัย</translation>
     </message>
     <message id="id-izaro-I-die-for-the-empire!">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="30"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="32"/>
         <source>Izaro: I die for the Empire!</source>
         <extracomment>Izaro finish line &quot;I die for the Empire!&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ข้า​ตาย​เพื่อ​จักรวรรดิ!</translation>
     </message>
     <message id="id-izaro-you-are-free">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="58"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="60"/>
         <source>Izaro: You are free!</source>
         <extracomment>Izaro finish line &quot;You are free!&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: เจ้า​เป็น​อิสระ​เสีย​แล้ว!</translation>
     </message>
     <message id="id-izaro-The-trap-of-tyranny-is-inescapable">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="62"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="64"/>
         <source>Izaro: The trap of tyranny is inescapable.</source>
         <extracomment>Izaro finish line &quot;The trap of tyranny is inescapable.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ไม่มี​ผู้​ใด​หลบหนี​กับดัก​แห่ง​ความ​เผด็จการ​ได้​พ้น</translation>
     </message>
     <message id="id-izaro-complex-machinations-converge">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="71"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="73"/>
         <source>Izaro: Complex machinations converge to a single act of power.</source>
         <extracomment>Izaro battle start line &quot;Complex machinations converge to a single act of power.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: แผนการซับซ้อนทั้งหลายนำไปสู่การกระทำเพื่อแสวงอำนาจเพียงครั้งเดียว</translation>
     </message>
     <message id="id-izaro-slowness-lends-strength-to-ones-enemies">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="75"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="77"/>
         <source>Izaro: Slowness lends strength to one&apos;s enemies.</source>
         <extracomment>Izaro battle start line &quot;Slowness lends strength to one&apos;s enemies.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ความ​เชื่อง​ช้า​มอบ​พละ​กำลัง​ให้​แก่​ศัตรู</translation>
     </message>
     <message id="id-izaro-when-one-defiles-the-effigy-one-defiles-the-emperor">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="79"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="81"/>
         <source>Izaro: When one defiles the effigy, one defiles the emperor.</source>
         <extracomment>Izaro battle start line &quot;When one defiles the effigy, one defiles the emperor.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: เมื่อ​มัน​ผู้​ใด​ลบหลู่​รูป​เคารพ มัน​ผู้​นั้น​ย่อม​ลบหลู่​จักรพรรดิ​เช่น​กัน</translation>
     </message>
     <message id="id-izaro-the-essence-of-an-empire">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="83"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="85"/>
         <source>Izaro: The essence of an empire must be shared equally amongst all of its citizens.</source>
         <extracomment>Izaro battle start line &quot;The essence of an empire must be shared equally amongst all of its citizens.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: แก่นแท้​ของ​จักรวรรดิ​ต้อง​แบ่ง​ให้​กับ​พลเมือง​ทุกคน​อย่าง​เท่าเทียม</translation>
     </message>
     <message id="id-izaro-it-is-the-sovereign-who-empowers-the-sceptre">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="87"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="89"/>
         <source>Izaro: It is the sovereign who empowers the sceptre. Not the other way round.</source>
         <extracomment>Izaro battle start line &quot;It is the sovereign who empowers the sceptre. Not the other way round.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: กษัตริย์​เป็น​ผู้​ให้​อำนาจ​แก่​พระคทา พระคทา​หา​ได้​ให้​อำนาจ​ไม่</translation>
     </message>
     <message id="id-izaro-some-things-that-slumber-should-never-be-awoken">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="91"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="93"/>
         <source>Izaro: Some things that slumber should never be awoken.</source>
         <extracomment>Izaro battle start line &quot;Some things that slumber should never be awoken.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: บาง​สิ่ง​ที่​หลับ​ใหล​ย่อม​มิ​ควร​ปลุก​ให้​ตื่น​จาก​ภวังค์</translation>
     </message>
     <message id="id-izaro-an-emperor-is-only-as-efficient-as-those-he-commands">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="95"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="97"/>
         <source>Izaro: An emperor is only as efficient as those he commands.</source>
         <extracomment>Izaro battle start line &quot;An emperor is only as efficient as those he commands.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: จักรพรรดิ​ผู้​หนึ่ง​ย่อมมี​ประสิทธิภาพ​เท่ากับ​ผู้​ที่​เขา​บัญชา</translation>
     </message>
     <message id="id-izaro-The-emperor-beckons-and-the-world-attends">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="99"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="101"/>
         <source>Izaro: The emperor beckons and the world attends.</source>
         <extracomment>Izaro battle start line &quot;The emperor beckons and the world attends.&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: จักรพรรดิ​เรียก​หา โลกน้อมรับ​บัญชา</translation>
     </message>
     <message id="id-izaro-by-the-goddess-what-ambition">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="108"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="110"/>
         <source>Izaro: By the Goddess! What ambition!</source>
         <extracomment>Izaro battle finish line &quot;By the Goddess! What ambition!&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ท่าน​เทพี​ทรง​โปรด​! ช่าง​ทะเยอทะยาน​นัก​!</translation>
     </message>
     <message id="id-izaro-such-resilience">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="112"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="114"/>
         <source>Izaro: Such resilience!</source>
         <extracomment>Izaro battle finish line &quot;Such resilience!&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ช่าง​ทนทาน​ยิ่ง​นัก​!</translation>
     </message>
     <message id="id-izaro-you-are-inexhaustible">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="116"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="118"/>
         <source>Izaro: You are inexhaustible!</source>
         <extracomment>Izaro battle finish line &quot;You are inexhaustible!&quot;. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: เจ้า​มิ​อ่อน​แรง​แม้แต่​น้อย​!</translation>
     </message>
     <message id="id-izaro-delight-in-your-gilded-dungeon-male">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="34"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="36"/>
         <source>Izaro: Delight in your gilded dungeon, ascendant.</source>
         <extracomment>Izaro finish line &quot;Delight in your gilded dungeon, ascendant.&quot; (male version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: จง​ยินดี​กับ​คุก​ประดับ​ทอง​ของ​เจ้า​เถิด ผู้​ใฝ่สูง</translation>
     </message>
     <message id="id-izaro-delight-in-your-gilded-dungeon-female">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="38"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="40"/>
         <source>Izaro: Delight in your gilded dungeon, ascendant.</source>
         <extracomment>Izaro finish line &quot;Delight in your gilded dungeon, ascendant.&quot; (female version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: จง​ยินดี​กับ​คุก​ประดับ​ทอง​ของ​เจ้า​เถิด ผู้​ใฝ่สูง</translation>
     </message>
     <message id="id-izaro-your-destination-is-more-dangerous-male">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="42"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="44"/>
         <source>Izaro: Your destination is more dangerous than the journey, ascendant.</source>
         <extracomment>Izaro finish line &quot;Your destination is more dangerous than the journey, ascendant.&quot;. (male version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ปลาย​ทาง​ของ​เจ้า​นั้น​ช่าง​อันตราย​กว่า​การ​เดิน​ทางนัก ผู้ใฝ่สูง</translation>
     </message>
     <message id="id-izaro-your-destination-is-more-dangerous-female">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="46"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="48"/>
         <source>Izaro: Your destination is more dangerous than the journey, ascendant.</source>
         <extracomment>Izaro finish line &quot;Your destination is more dangerous than the journey, ascendant.&quot;. (female version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ปลาย​ทาง​ของ​เจ้า​นั้น​ช่าง​อันตราย​กว่า​การ​เดิน​ทางนัก ผู้ใฝ่สูง</translation>
     </message>
     <message id="id-izaro-triumphant-at-last-male">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="50"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="52"/>
         <source>Izaro: Triumphant at last!</source>
         <extracomment>Izaro finish line &quot;Triumphant at last!&quot;. (male version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ใน​ที่สุด​เจ้า​ก็​พบ​ประสบ​ชัย​!</translation>
     </message>
     <message id="id-izaro-triumphant-at-last-female">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="54"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="56"/>
         <source>Izaro: Triumphant at last!</source>
         <extracomment>Izaro finish line &quot;Triumphant at last!&quot;. (female version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: ใน​ที่สุด​เจ้า​ก็​พบ​ประสบ​ชัย​!</translation>
     </message>
     <message id="id-izaro-you-were-born-for-this-male">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="120"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="122"/>
         <source>Izaro: You were born for this!</source>
         <extracomment>Izaro battle finish line &quot;You were born for this!&quot;. (male version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: เจ้า​เกิด​มา​เพื่อ​การ​นี้​!</translation>
     </message>
     <message id="id-izaro-you-were-born-for-this-female">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="124"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="126"/>
         <source>Izaro: You were born for this!</source>
         <extracomment>Izaro battle finish line &quot;You were born for this!&quot;. (female version). Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation>อีซาโร: เจ้า​เกิด​มา​เพื่อ​การ​นี้​!</translation>
     </message>
     <message id="id-labyrinth-a-portal-to-izaro-appears">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="133"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="135"/>
         <source>A portal to Izaro appears.</source>
         <extracomment>Portal spawn. Must match exactly lines displayed in Path of Exile client chat</extracomment>
         <label>Labyrinth</label>
         <translation type="unfinished"></translation>
     </message>
     <message id="id-basilica-annex">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="142"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="144"/>
         <source>Basilica Annex</source>
         <extracomment>Basilica Annex room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ส่วนเสริมโบสถ์</translation>
     </message>
     <message id="id-basilica-atrium">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="146"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="148"/>
         <source>Basilica Atrium</source>
         <extracomment>Basilica Atrium room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ใจกลางโบสถ์</translation>
     </message>
     <message id="id-basilica-halls">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="150"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="152"/>
         <source>Basilica Halls</source>
         <extracomment>Basilica Halls room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ห้องโถงโบสถ์</translation>
     </message>
     <message id="id-basilica-passage">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="154"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="156"/>
         <source>Basilica Passage</source>
         <extracomment>Basilica Passage room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางผ่านโบสถ์</translation>
     </message>
     <message id="id-domain-crossing">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="158"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="160"/>
         <source>Domain Crossing</source>
         <extracomment>Domain Crossing room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางข้ามที่ดิน</translation>
     </message>
     <message id="id-domain-enclosure">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="162"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="164"/>
         <source>Domain Enclosure</source>
         <extracomment>Domain Enclosure room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางปิดล้อมที่ดิน</translation>
     </message>
     <message id="id-domain-path">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="166"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="168"/>
         <source>Domain Path</source>
         <extracomment>Domain Path room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>เส้นทางที่ดิน</translation>
     </message>
     <message id="id-domain-walkways">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="170"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="172"/>
         <source>Domain Walkways</source>
         <extracomment>Domain Walkways room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางเดินที่ดิน</translation>
     </message>
     <message id="id-estate-crossing">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="174"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="176"/>
         <source>Estate Crossing</source>
         <extracomment>Estate Crossing room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางข้ามคฤหาสน์</translation>
     </message>
     <message id="id-estate-enclosure">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="178"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="180"/>
         <source>Estate Enclosure</source>
         <extracomment>Estate Enclosure room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางปิดล้อมคฤหาสน์</translation>
     </message>
     <message id="id-estate-path">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="182"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="184"/>
         <source>Estate Path</source>
         <extracomment>Estate Path room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>เส้นทางคฤหาสน์</translation>
     </message>
     <message id="id-estate-walkways">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="186"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="188"/>
         <source>Estate Walkways</source>
         <extracomment>Estate Walkways room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางเดินคฤหาสน์</translation>
     </message>
     <message id="id-mansion-annex">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="190"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="192"/>
         <source>Mansion Annex</source>
         <extracomment>Mansion Annex room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ส่วนเสริมแมนชั่น</translation>
     </message>
     <message id="id-mansion-atrium">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="194"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="196"/>
         <source>Mansion Atrium</source>
         <extracomment>Mansion Atrium room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ใจกลางแมนชั่น</translation>
     </message>
     <message id="id-mansion-halls">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="198"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="200"/>
         <source>Mansion Halls</source>
         <extracomment>Mansion Halls room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ห้องโถงแมนชั่น</translation>
     </message>
     <message id="id-mansion-passage">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="202"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="204"/>
         <source>Mansion Passage</source>
         <extracomment>Mansion Passage room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางผ่านแมนชั่น</translation>
     </message>
     <message id="id-sanitorium-annex">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="206"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="208"/>
         <source>Sanitorium Annex</source>
         <extracomment>Sanitorium Annex room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ส่วนเสริมสถานพักฟื้น</translation>
     </message>
+    <message id="id-sanitorium-atrium">
+        <location filename="../../common/src/worker/logwatcher.cpp" line="212"/>
+        <source>Sanitorium Atrium</source>
+        <extracomment>Sanitorium Atrium room name. Must match exactly room name displayed in Path of Exile client</extracomment>
+        <label>Labyrinth</label>
+        <translation>ใจกลางสถานพักฟื้น</translation>
+    </message>
     <message id="id-sanitorium-halls">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="210"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="216"/>
         <source>Sanitorium Halls</source>
         <extracomment>Sanitorium Halls room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ห้องโถงสถานพักฟื้น</translation>
     </message>
     <message id="id-sanitorium-passage">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="214"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="220"/>
         <source>Sanitorium Passage</source>
         <extracomment>Sanitorium Passage room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางผ่านสถานพักฟื้น</translation>
     </message>
     <message id="id-sepulchre-annex">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="218"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="224"/>
         <source>Sepulchre Annex</source>
         <extracomment>Sepulchre Annex room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ส่วนเสริมสุสาน</translation>
     </message>
     <message id="id-sepulchre-atrium">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="222"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="228"/>
         <source>Sepulchre Atrium</source>
         <extracomment>Sepulchre Atrium room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ใจกลางสุสาน</translation>
     </message>
     <message id="id-sepulchre-halls">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="226"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="232"/>
         <source>Sepulchre Halls</source>
         <extracomment>Sepulchre Halls room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ห้องโถงสุสาน</translation>
     </message>
     <message id="id-sepulchre-passage">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="230"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="236"/>
         <source>Sepulchre Passage</source>
         <extracomment>Sepulchre Passage room name. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
         <translation>ทางผ่านสุสาน</translation>
     </message>
     <message id="id-labyrinth-regex-you-have-entered">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="299"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="305"/>
         <source>^You have entered (.*?)\.$</source>
         <oldsource>^: You have entered (.*?)\.$</oldsource>
         <extracomment>Regular expression used to match room entered by player character in Path of Exile client log file (.*?) Matches and captures the room name.</extracomment>
@@ -355,7 +362,7 @@
         <translation>^คุณเข้าสู่ (.*?)$</translation>
     </message>
     <message id="id-labyrinth-aspirants-plaza">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="311"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="317"/>
         <source>Aspirants&apos; Plaza</source>
         <extracomment>Room name: Aspirants&apos; Plaza. Must match exactly room name displayed in Path of Exile client</extracomment>
         <label>Labyrinth</label>
@@ -719,7 +726,7 @@
         <translation>เอาชนะอิซาโร่</translation>
     </message>
     <message id="id-loaded-map">
-        <location filename="../qml/instruction/LoadedMapInstructionItem.qml" line="25"/>
+        <location filename="../qml/instruction/LoadedMapInstructionItem.qml" line="24"/>
         <source>Loaded Map:</source>
         <extracomment>Label displayed before the name of the loaded map</extracomment>
         <label>Instruction</label>
@@ -733,7 +740,7 @@
         <translation>ยกเค้า:</translation>
     </message>
     <message id="id-loaded-map-text">
-        <location filename="../qml/instruction/LoadedMapInstructionItem.qml" line="35"/>
+        <location filename="../qml/instruction/LoadedMapInstructionItem.qml" line="34"/>
         <source>%1 %2</source>
         <extracomment>Text displayed under compass when player teleports to labyrinth plaza. First parameter is date (formatted using current locale) Second parameter is difficulty (Normal, Cruel, Merciless or Uber)</extracomment>
         <label>Instruction</label>
@@ -1076,7 +1083,7 @@ You can try to:
         <translation>แผนที่เขาวงกต (*.json *.map)</translation>
     </message>
     <message id="id-aspirants-trial">
-        <location filename="../../common/src/worker/logwatcher.cpp" line="405"/>
+        <location filename="../../common/src/worker/logwatcher.cpp" line="411"/>
         <source>Aspirant&apos;s Trial</source>
         <extracomment>Label &quot;Aspirant&apos;s Trial&quot;</extracomment>
         <label>Planner</label>
@@ -1146,7 +1153,7 @@ You can try to:
         <translation>ใช้ค่าที่ตั้งไว้ล่วงหน้า</translation>
     </message>
     <message id="id-trayicon-labcompass">
-        <location filename="../src/application.cpp" line="140"/>
+        <location filename="../src/application.cpp" line="146"/>
         <source>LabCompass</source>
         <extracomment>Tooltip for tray icon</extracomment>
         <label>TrayIcon</label>
@@ -1167,14 +1174,14 @@ You can try to:
         <translation>ออกจาก</translation>
     </message>
     <message id="id-failed-to-import-file-title">
-        <location filename="../src/application.cpp" line="265"/>
+        <location filename="../src/application.cpp" line="277"/>
         <source>Failed to import file.</source>
         <extracomment>Title for import file error</extracomment>
         <label>Error</label>
         <translation>ไม่สามารถนำเข้าไฟล์ได้.</translation>
     </message>
     <message id="id-failed-to-import-file-text">
-        <location filename="../src/application.cpp" line="270"/>
+        <location filename="../src/application.cpp" line="282"/>
         <source>JSON file cannot be imported. Please check logs at %1</source>
         <oldsource>JSON file cannot be imported. Please check logs at %1.</oldsource>
         <extracomment>Text for import file error</extracomment>

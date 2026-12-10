@@ -206,6 +206,10 @@ const QStringList getRoomNames() {
         //% "Sanitorium Annex"
         //@ Labyrinth
         qtTrId("id-sanitorium-annex"),
+        //: Sanitorium Atrium room name. Must match exactly room name displayed in Path of Exile client
+        //% "Sanitorium Atrium"
+        //@ Labyrinth
+        qtTrId("id-sanitorium-atrium"),
         //: Sanitorium Halls room name. Must match exactly room name displayed in Path of Exile client
         //% "Sanitorium Halls"
         //@ Labyrinth
