@@ -20,7 +20,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(CMAKE_AUTORCC TRUE)
 
-include(CompilerWarnings.cmake)
+include(CMake/CompilerWarnings.cmake)
 
 # Ignore warnings related to private modules
 set(QT_NO_PRIVATE_MODULE_WARNING ON)
